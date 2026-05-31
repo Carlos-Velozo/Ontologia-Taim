@@ -1,0 +1,855 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+         xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+         xmlns:owl="http://www.w3.org/2002/07/owl#"
+         xml:base="http://www.exemplo.org/taim.owl"
+         xmlns="http://www.exemplo.org/taim.owl#">
+
+<owl:Ontology rdf:about="http://www.exemplo.org/taim.owl"/>
+
+<owl:ObjectProperty rdf:about="#envolveAnimal">
+  <rdfs:domain rdf:resource="#EventoAtropelamento"/>
+  <rdfs:range rdf:resource="#Animal"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#ocorreEm">
+  <rdfs:domain rdf:resource="#EventoAtropelamento"/>
+  <rdfs:range rdf:resource="#TrechoRodovia"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#ocorreSob">
+  <rdfs:domain rdf:resource="#EventoAtropelamento"/>
+  <rdfs:range rdf:resource="#Clima"/>
+</owl:ObjectProperty>
+
+<owl:Class rdf:about="#Animal">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Mamifero">
+  <rdfs:subClassOf rdf:resource="#Animal"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Ave">
+  <rdfs:subClassOf rdf:resource="#Animal"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Reptil">
+  <rdfs:subClassOf rdf:resource="#Animal"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Habitat">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Banhado">
+  <rdfs:subClassOf rdf:resource="#Habitat"/>
+</owl:Class>
+
+<owl:Class rdf:about="#CorpoDagua">
+  <rdfs:subClassOf rdf:resource="#Habitat"/>
+</owl:Class>
+
+<owl:Class rdf:about="#InfraestruturaViaria">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:Class rdf:about="#TrechoRodovia">
+  <rdfs:subClassOf rdf:resource="#InfraestruturaViaria"/>
+</owl:Class>
+
+<owl:Class rdf:about="#CondicaoAmbiental">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Clima">
+  <rdfs:subClassOf rdf:resource="#CondicaoAmbiental"/>
+</owl:Class>
+
+<owl:Class rdf:about="#EventoAtropelamento">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:NamedIndividual rdf:about="#banhado_do_taim">
+  <rdf:type rdf:resource="#Banhado"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#lagoa_mangueira">
+  <rdf:type rdf:resource="#CorpoDagua"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#chuva_forte">
+  <rdf:type rdf:resource="#Clima"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#tempo_seco">
+  <rdf:type rdf:resource="#Clima"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#neblina_intensa">
+  <rdf:type rdf:resource="#Clima"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#trecho_BR471_km10">
+  <rdf:type rdf:resource="#TrechoRodovia"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#trecho_BR471_km11">
+  <rdf:type rdf:resource="#TrechoRodovia"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#trecho_BR471_km12">
+  <rdf:type rdf:resource="#TrechoRodovia"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#trecho_BR471_km13">
+  <rdf:type rdf:resource="#TrechoRodovia"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#trecho_BR471_km14">
+  <rdf:type rdf:resource="#TrechoRodovia"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#trecho_BR471_km15">
+  <rdf:type rdf:resource="#TrechoRodovia"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#trecho_BR471_km16">
+  <rdf:type rdf:resource="#TrechoRodovia"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#trecho_BR471_km17">
+  <rdf:type rdf:resource="#TrechoRodovia"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#trecho_BR471_km18">
+  <rdf:type rdf:resource="#TrechoRodovia"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#trecho_BR471_km19">
+  <rdf:type rdf:resource="#TrechoRodovia"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#trecho_BR471_km20">
+  <rdf:type rdf:resource="#TrechoRodovia"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#trecho_BR471_km21">
+  <rdf:type rdf:resource="#TrechoRodovia"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#trecho_BR471_km22">
+  <rdf:type rdf:resource="#TrechoRodovia"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#trecho_BR471_km23">
+  <rdf:type rdf:resource="#TrechoRodovia"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#trecho_BR471_km24">
+  <rdf:type rdf:resource="#TrechoRodovia"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#trecho_BR471_km25">
+  <rdf:type rdf:resource="#TrechoRodovia"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#trecho_BR471_km26">
+  <rdf:type rdf:resource="#TrechoRodovia"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#trecho_BR471_km27">
+  <rdf:type rdf:resource="#TrechoRodovia"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#trecho_BR471_km28">
+  <rdf:type rdf:resource="#TrechoRodovia"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#trecho_BR471_km29">
+  <rdf:type rdf:resource="#TrechoRodovia"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#jacare_001">
+  <rdf:type rdf:resource="#Reptil"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#capivara_002">
+  <rdf:type rdf:resource="#Mamifero"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#capivara_003">
+  <rdf:type rdf:resource="#Mamifero"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#jacare_004">
+  <rdf:type rdf:resource="#Reptil"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#tacha_005">
+  <rdf:type rdf:resource="#Ave"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#capivara_006">
+  <rdf:type rdf:resource="#Mamifero"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#capivara_007">
+  <rdf:type rdf:resource="#Mamifero"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#capivara_008">
+  <rdf:type rdf:resource="#Mamifero"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#jacare_009">
+  <rdf:type rdf:resource="#Reptil"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#capivara_010">
+  <rdf:type rdf:resource="#Mamifero"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#jacare_011">
+  <rdf:type rdf:resource="#Reptil"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#jacare_012">
+  <rdf:type rdf:resource="#Reptil"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#jacare_013">
+  <rdf:type rdf:resource="#Reptil"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#capivara_014">
+  <rdf:type rdf:resource="#Mamifero"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#jacare_015">
+  <rdf:type rdf:resource="#Reptil"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#tacha_016">
+  <rdf:type rdf:resource="#Ave"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#capivara_017">
+  <rdf:type rdf:resource="#Mamifero"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#capivara_018">
+  <rdf:type rdf:resource="#Mamifero"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#capivara_019">
+  <rdf:type rdf:resource="#Mamifero"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#capivara_020">
+  <rdf:type rdf:resource="#Mamifero"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#capivara_021">
+  <rdf:type rdf:resource="#Mamifero"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#jacare_022">
+  <rdf:type rdf:resource="#Reptil"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#jacare_023">
+  <rdf:type rdf:resource="#Reptil"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#capivara_024">
+  <rdf:type rdf:resource="#Mamifero"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#jacare_025">
+  <rdf:type rdf:resource="#Reptil"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#capivara_026">
+  <rdf:type rdf:resource="#Mamifero"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#jacare_027">
+  <rdf:type rdf:resource="#Reptil"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#jacare_028">
+  <rdf:type rdf:resource="#Reptil"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#jacare_029">
+  <rdf:type rdf:resource="#Reptil"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#jacare_030">
+  <rdf:type rdf:resource="#Reptil"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_001">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_014"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km17"/>
+  <ocorreSob rdf:resource="#tempo_seco"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_002">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_019"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km18"/>
+  <ocorreSob rdf:resource="#chuva_forte"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_003">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_025"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km15"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_004">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_014"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km20"/>
+  <ocorreSob rdf:resource="#tempo_seco"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_005">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#tacha_005"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km16"/>
+  <ocorreSob rdf:resource="#tempo_seco"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_006">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_004"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km12"/>
+  <ocorreSob rdf:resource="#tempo_seco"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_007">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_004"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km21"/>
+  <ocorreSob rdf:resource="#tempo_seco"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_008">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_020"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km18"/>
+  <ocorreSob rdf:resource="#chuva_forte"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_009">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_024"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km24"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_010">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_004"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km22"/>
+  <ocorreSob rdf:resource="#chuva_forte"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_011">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_018"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km19"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_012">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_020"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km21"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_013">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_007"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km12"/>
+  <ocorreSob rdf:resource="#chuva_forte"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_014">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_022"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km17"/>
+  <ocorreSob rdf:resource="#tempo_seco"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_015">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_003"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km17"/>
+  <ocorreSob rdf:resource="#chuva_forte"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_016">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_013"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km18"/>
+  <ocorreSob rdf:resource="#tempo_seco"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_017">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_021"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km21"/>
+  <ocorreSob rdf:resource="#chuva_forte"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_018">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_012"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km21"/>
+  <ocorreSob rdf:resource="#chuva_forte"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_019">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_022"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km18"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_020">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_030"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km12"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_021">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_021"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km15"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_022">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_024"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km17"/>
+  <ocorreSob rdf:resource="#chuva_forte"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_023">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_015"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km22"/>
+  <ocorreSob rdf:resource="#tempo_seco"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_024">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_030"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km27"/>
+  <ocorreSob rdf:resource="#chuva_forte"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_025">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_022"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km20"/>
+  <ocorreSob rdf:resource="#chuva_forte"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_026">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_008"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km11"/>
+  <ocorreSob rdf:resource="#tempo_seco"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_027">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_013"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km18"/>
+  <ocorreSob rdf:resource="#chuva_forte"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_028">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_007"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km28"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_029">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_011"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km16"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_030">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#tacha_016"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km22"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_031">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_015"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km14"/>
+  <ocorreSob rdf:resource="#tempo_seco"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_032">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#tacha_005"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km17"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_033">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_018"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km27"/>
+  <ocorreSob rdf:resource="#tempo_seco"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_034">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_024"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km28"/>
+  <ocorreSob rdf:resource="#tempo_seco"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_035">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_029"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km28"/>
+  <ocorreSob rdf:resource="#tempo_seco"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_036">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_012"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km17"/>
+  <ocorreSob rdf:resource="#chuva_forte"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_037">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_017"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km25"/>
+  <ocorreSob rdf:resource="#chuva_forte"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_038">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_025"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km11"/>
+  <ocorreSob rdf:resource="#chuva_forte"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_039">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#tacha_005"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km15"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_040">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_014"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km29"/>
+  <ocorreSob rdf:resource="#chuva_forte"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_041">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_013"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km22"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_042">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_015"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km26"/>
+  <ocorreSob rdf:resource="#tempo_seco"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_043">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_018"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km10"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_044">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_024"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km13"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_045">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_029"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km27"/>
+  <ocorreSob rdf:resource="#tempo_seco"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_046">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_025"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km20"/>
+  <ocorreSob rdf:resource="#chuva_forte"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_047">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_010"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km23"/>
+  <ocorreSob rdf:resource="#chuva_forte"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_048">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_015"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km10"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_049">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_029"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km18"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_050">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_025"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km15"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_051">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_030"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km13"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_052">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_010"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km26"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_053">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_007"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km14"/>
+  <ocorreSob rdf:resource="#tempo_seco"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_054">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_025"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km15"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_055">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_025"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km26"/>
+  <ocorreSob rdf:resource="#chuva_forte"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_056">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_020"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km20"/>
+  <ocorreSob rdf:resource="#tempo_seco"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_057">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_001"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km13"/>
+  <ocorreSob rdf:resource="#tempo_seco"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_058">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_029"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km19"/>
+  <ocorreSob rdf:resource="#chuva_forte"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_059">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_002"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km17"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_060">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_003"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km12"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_061">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#tacha_016"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km12"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_062">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_025"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km14"/>
+  <ocorreSob rdf:resource="#chuva_forte"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_063">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_022"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km25"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_064">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_006"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km18"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_065">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_028"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km29"/>
+  <ocorreSob rdf:resource="#tempo_seco"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_066">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_007"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km27"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_067">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_023"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km16"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_068">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_010"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km22"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_069">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_021"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km21"/>
+  <ocorreSob rdf:resource="#tempo_seco"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_070">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_029"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km26"/>
+  <ocorreSob rdf:resource="#tempo_seco"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_071">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_004"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km17"/>
+  <ocorreSob rdf:resource="#chuva_forte"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_072">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_003"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km20"/>
+  <ocorreSob rdf:resource="#chuva_forte"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_073">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_019"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km27"/>
+  <ocorreSob rdf:resource="#chuva_forte"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_074">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_019"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km17"/>
+  <ocorreSob rdf:resource="#chuva_forte"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_075">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_003"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km11"/>
+  <ocorreSob rdf:resource="#chuva_forte"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_076">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_003"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km11"/>
+  <ocorreSob rdf:resource="#tempo_seco"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_077">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_003"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km26"/>
+  <ocorreSob rdf:resource="#chuva_forte"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_078">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_009"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km25"/>
+  <ocorreSob rdf:resource="#chuva_forte"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_079">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#capivara_018"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km14"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#evento_atropelamento_080">
+  <rdf:type rdf:resource="#EventoAtropelamento"/>
+  <envolveAnimal rdf:resource="#jacare_030"/>
+  <ocorreEm rdf:resource="#trecho_BR471_km28"/>
+  <ocorreSob rdf:resource="#neblina_intensa"/>
+</owl:NamedIndividual>
+
+
+</rdf:RDF>
